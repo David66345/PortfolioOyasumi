@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Autobiografía</title>
+	<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
+<link rel="shortcut icon" href="/images/favicon.ico">
+    <!-- Bootstrap -->
+	<link href="css/style.css" rel="stylesheet">
+	<link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+	
+  </head>
+  <body>
+  	<!-- body code goes here -->
+    <div class="container-fluid">
+	  <nav class="navbar navbar-expand-lg navbar-dark bg-dark"> <a class="navbar-brand" href="index.html">OYASUMI</a>
+	    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent1" aria-controls="navbarSupportedContent1" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+	    <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+	      <ul class="navbar-nav mr-auto">
+	        <li class="nav-item active"> 
+				<a class="nav-link" href="index.html">HOME <span class="sr-only">(current)</span></a> </li>
+	        <li class="nav-item"> <a class="nav-link" href="contacto.html">CONTACTO</a> </li>
+	        <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown1" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> SERVICIOS </a>
+	          <div class="dropdown-menu" aria-labelledby="navbarDropdown1"> 
+				  <a class="dropdown-item" href="empresa.html">EMPRESA</a> 
+				  <a class="dropdown-item" href="ilustraciones.html">ILUSTRACIONES</a>
+				  <a class="dropdown-item" href="escritos.html">ESCRITOS</a>
+				  <a class="dropdown-item" href="procesos.html">PROCESOS</a>
+	            <div class="dropdown-divider"></div>
+	            <a class="dropdown-item" href="autobiografia.html">AUTOBIOGRAFÍA</a> </div>
+            </li>
+          </ul>
+	      <form class="form-inline my-2 my-lg-0" onsubmit="buscar(event)">
+			  <input id="searchInput" class="form-control mr-sm-2" type="search" placeholder="Buscar..." aria-label="Search">
+			  <button class="btn btn-outline-success my-2 my-sm-0" type="submit">BÚSQUEDA</button>
+			</form>
+        </div>
+      </nav>
+    </div>
+	  
+  <div class="container mt-5">
+    <div class="row align-items-center">
+
+        <!-- Columna del texto -->
+        <div class="col-md-8 animate-img">
+            <h2 class="mb-4">Sobre mí</h2>
+
+            <p style="font-size: 18px; font-weight: normal;">
+                Mi nombre es <span style="color: #808080">David Kaleb Real Haro</span>, 
+                soy un ilustrador, escritor y estudiante de Diseño Mexicano que publica su arte en plataformas como 
+                <span style="color: #FF4C00">Instagram</span>, 
+                <span style="color: #229AFF">Facebook</span>, 
+                <span style="color: #484848">Threads</span>, 
+                <span style="color: #0F9A60">DevianArts</span>, 
+                X y <span style="color: #7A361D">Wattpad</span>.
+				<br>
+				Cuento con conocimientos interdisciplinarios, con una carrera en Desarrollo de Software, así como en matemáticas.
+				<br>
+				Durante el semestre se desarrollaron distintas actividades relacionadas con aprender sobre las herramientas básicas para el diseño web. Aunque fue una experiencia agradable, en el sentido en que tuvimos bastante tiempo para desarrollar las actividades, además de que eran sencillas de comprender y rápidas de realizar con la suficiente calma, me hubiera gustado haber tenido más clases presenciales. También que nos hubieramos centrado más en algunas cuestiones de como funciona el código o indagar más sobre las distintas etiquetas, componentes y propiedades tanto del HTML como del CSS, y en el mejor de los casos un poco de las funciones más básicas de JavaScript o PHP; haber visto más a fondo el diseño responsivo, maquetaciones de página o cuestiones no tan relacionadas al uso de las plantillas o componentes ya prediseñados. Sin embargo, sé que tanto por cuestiones de tiempo como por practicidad es complicado que eso ocurririera. Aun así creo que como un acercamiento a parte del diseño web, fue bueno y cómodo.
+            </p>
+        </div>
+
+        <!-- Columna de la imagen -->
+        <div class="col-md-4 text-center">
+            <img src="images/foto.jpg" class="img-fluid rounded-circle shadow animate-img animate-delay-2" 
+                 alt="Fotografía personal" style="max-width: 200px">
+        </div>
+
+    </div>
+</div>
+
+	  <hr>
+	  <footer class="text-center">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <p>Copyright © OYASUMI. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  <!-- jQuery (necessary for Bootstrap's JavaScript plugins) --> 
+	  <script src="js/script.js"></script>
+	<script src="js/jquery-3.4.1.min.js"></script>
+
+	<!-- Include all compiled plugins (below), or include individual files as needed -->
+	<script src="js/popper.min.js"></script> 
+  <script src="js/bootstrap-4.4.1.js"></script>
+  </body>
+</html>
